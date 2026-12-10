@@ -37,7 +37,7 @@ footer{padding:40px 28px;color:#777;font-size:12px;letter-spacing:.25em;text-tra
 #lightbox button{position:absolute;background:none;border:0;color:#fff;font-size:34px;cursor:pointer;padding:20px}
 #lb-close{top:0;right:0}#lb-prev{left:0}#lb-next{right:0}
 @media(max-width:640px){nav{gap:16px}header{padding:16px}}
-</style></head><body>
+</style><script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script></head><body>
 <header><a class="wordmark" href="#">FOOLMADE BY JAY</a>
 <nav><a href="#portfolio">Portfolio</a><a href="#about">About</a><a href="#contact">Contact</a>
 <a href="https://www.instagram.com/foolmade.byjay/" target="_blank" rel="noopener">Instagram</a></nav></header>
@@ -85,4 +85,6 @@ lb.onclick=e=>{if(e.target===lb)lb.classList.remove('open');};
 addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;
  if(e.key==='Escape')lb.classList.remove('open');
  if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1);});
+</script><script>
+if(window.netlifyIdentity){window.netlifyIdentity.on("init",function(user){if(!user){window.netlifyIdentity.on("login",function(){document.location.href="/admin/";});}});}
 </script></body></html>
