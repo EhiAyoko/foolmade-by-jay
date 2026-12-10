@@ -1,0 +1,34 @@
+backend:
+  name: git-gateway
+  branch: main
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+collections:
+  - name: "site"
+    label: "Site"
+    files:
+      - name: "photos"
+        label: "Galleries"
+        file: "content/photos.json"
+        fields:
+          - label: "Hero photo"
+            name: "hero"
+            widget: "image"
+          - label: "Galleries"
+            name: "galleries"
+            widget: "list"
+            fields:
+              - label: "Gallery title"
+                name: "title"
+                widget: "string"
+              - label: "Photos"
+                name: "photos"
+                widget: "list"
+                fields:
+                  - label: "Photo"
+                    name: "image"
+                    widget: "image"
+                  - label: "Description"
+                    name: "alt"
+                    widget: "string"
+                    required: false
